@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345656729851",
+    "project_id": "madsemesterproject-2721b",
+    "storage_bucket": "madsemesterproject-2721b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345656729851:android:908d9d53b1676e3e03905e",
+        "android_client_info": {
+          "package_name": "com.example.madsemesterproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB89nQ82A3zsWazmUCtGeqHkpGfoJP0I1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
